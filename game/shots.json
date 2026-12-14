@@ -1,0 +1,6 @@
+[
+  { "name": "01-ember-ford.jpg", "query": "?shot=cover&seed=7" },
+  { "name": "02-campaign.jpg", "query": "?shot=campaign&seed=7" },
+  { "name": "03-ashen-keep.jpg", "query": "?shot=boss&seed=7" },
+  { "name": "04-victory.jpg", "query": "?shot=victory&seed=7" }
+]
